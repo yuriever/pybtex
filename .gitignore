@@ -1,28 +1,33 @@
-*.pyc
-*~
-*.swp
-*.orig
+# Dependency
+/docs/theme/node_modules
+/venv*/
+
+# Editor configuration
+.ropeproject
+/.idea
+
+# Build output
 *.egg-info
+/.coverage
+/build
+/dist
+/docs/build
+/pybtex.egg-info
+
+# Temporary file
+*.swp
+*~
+
+# Project artifact
+*.orig
+/.cache
+/.eggs
+/.mypy_cache
+/.pytest_cache
+/.tox
+/MANIFEST
+/Session.vim
 /docs/man1/*.1
 /examples/xampl.bibtexml
 /examples/xampl.yaml
-/build
-/docs/build
-/dist
-/venv*/
-/pybtex.egg-info
-/MANIFEST
-.ropeproject
-/.coverage
-/.tox
-/.cache
-/.eggs
-/Session.vim
 __pycache__
-/docs/theme/node_modules
-/.idea
-/.pytest_cache
-/.mypy_cache
-.DS_Store
-/.obsidian/
-/.trash/
